@@ -489,8 +489,8 @@ body.opened .wax-seal {
   top: 65%; 
 }
 
-.arrow-right { right: 25%; }
-.arrow-left { left: 25%; }
+.arrow-right { right: 20%; }
+.arrow-left { left: 20%; }
 
 .timeline-location {
   display: block;
