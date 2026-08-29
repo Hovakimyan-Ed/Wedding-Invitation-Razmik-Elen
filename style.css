@@ -581,9 +581,11 @@ body.opened .wax-seal {
 
 .countdown-section h2 {
   font-weight: 600;
-  margin-bottom: 40px;
+  margin: 40px 0;
+  margin-top: 0;
   letter-spacing: 1px;
 }
+
 
 .timer {
   display: flex;
